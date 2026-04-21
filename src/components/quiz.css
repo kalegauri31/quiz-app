@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.quiz-card {
+  width: 400px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Question */
+.question {
+  margin-bottom: 20px;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Option button */
+.option-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.option-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.selected {
+  background: #667eea;
+  color: white;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.nav button {
+  padding: 8px 15px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 5px;
+}
+
+.nav button:disabled {
+  background: gray;
+}
+
+/* Result button */
+.btn {
+  margin-top: 15px;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
